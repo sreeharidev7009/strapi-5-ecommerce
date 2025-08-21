@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_order_item_items",
+  "info": {
+    "displayName": "items",
+    "icon": "shoppingCart"
+  },
+  "options": {},
+  "attributes": {},
+  "config": {}
+}

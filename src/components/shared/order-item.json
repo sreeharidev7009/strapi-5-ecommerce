@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_order_items",
+  "info": {
+    "displayName": "OrderItem",
+    "icon": "shoppingCart"
+  },
+  "options": {},
+  "attributes": {
+    "product": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
+    },
+    "quantity": {
+      "type": "biginteger"
+    },
+    "price": {
+      "type": "decimal"
+    }
+  },
+  "config": {}
+}
