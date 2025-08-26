@@ -47,6 +47,28 @@
       "type": "component",
       "component": "order-item.items",
       "repeatable": true
+    },
+    "paymentIntentId": {
+      "type": "string"
+    },
+    "payment_status": {
+      "type": "enumeration",
+      "default": "pending",
+      "enum": [
+        "pending",
+        "succeeded",
+        "failed",
+        "refunded"
+      ]
+    },
+    "payment_method": {
+      "type": "enumeration",
+      "enum": [
+        "stripe",
+        "razorpay",
+        "paypal",
+        "cod"
+      ]
     }
   }
 }

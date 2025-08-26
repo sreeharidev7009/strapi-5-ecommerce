@@ -70,12 +70,10 @@
       "inversedBy": "users",
       "configurable": false
     },
-
     "phone": {
       "type": "string",
       "unique": true
     },
-
     "phoneNumber": {
       "type": "biginteger"
     },

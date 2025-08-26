@@ -774,6 +774,14 @@ export interface ApiOrderOrder extends Struct.CollectionTypeSchema {
       ['pending', 'paid', 'shipped', 'delivered', 'cancelled']
     >;
     orderNumber: Schema.Attribute.UID;
+    payment_method: Schema.Attribute.Enumeration<
+      ['stripe', 'razorpay', 'paypal', 'cod']
+    >;
+    payment_status: Schema.Attribute.Enumeration<
+      ['pending', 'succeeded', 'failed', 'refunded']
+    > &
+      Schema.Attribute.DefaultTo<'pending'>;
+    paymentIntentId: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     shipping_address: Schema.Attribute.Relation<
       'oneToOne',
